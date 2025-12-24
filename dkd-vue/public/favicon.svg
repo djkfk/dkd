@@ -1,0 +1,13 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景圆形 -->
+  <circle cx="16" cy="16" r="15" fill="#1a1a1a" stroke="#ff6b35" stroke-width="1"/>
+  
+  <!-- 蓝色环形路径 -->
+  <path d="M8,16 C8,10.4771525 12.4771525,6 18,6 C23.5228475,6 28,10.4771525 28,16 C28,21.5228475 23.5228475,26 18,26 C12.4771525,26 8,21.5228475 8,16 Z" fill="none" stroke="#007bff" stroke-width="2" stroke-linecap="round" stroke-dasharray="47, 23.5" stroke-dashoffset="0"/>
+  
+  <!-- 红色环形路径 -->
+  <path d="M8,16 C8,10.4771525 12.4771525,6 18,6 C23.5228475,6 28,10.4771525 28,16 C28,21.5228475 23.5228475,26 18,26 C12.4771525,26 8,21.5228475 8,16 Z" fill="none" stroke="#dc3545" stroke-width="2" stroke-linecap="round" stroke-dasharray="47, 23.5" stroke-dashoffset="23.5"/>
+  
+  <!-- 简化的DKD文字 -->
+  <text x="16" y="21" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ff6b35" text-anchor="middle">DKD</text>
+</svg>
